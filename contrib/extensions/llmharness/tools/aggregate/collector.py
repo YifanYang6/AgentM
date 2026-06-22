@@ -110,7 +110,7 @@ def _accumulate_graph(
     ids to continue strictly from there. So the aggregator just appends
     without renumbering. Cross-firing connectivity comes in via
     ``events[].external_refs[]``: each ``to_recent_event_id`` is the
-    global id of an event in the ``recent_graph`` slice the harness
+    global id of an event in the ``recent_records`` slice the harness
     presented to that firing. We resolve it against ``cum_events``
     BEFORE this firing's contribution lands, so the source event is
     the one the extractor actually saw.
